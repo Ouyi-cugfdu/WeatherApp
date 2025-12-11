@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">天气应用</string>
+    <!-- 在这里粘贴你的高德 API Key -->
+    <string name="gaode_api_key">c77c3a12ac467698e6e9a2e94deec8a5</string>
+
+    <!-- 城市代码示例 -->
+    <string name="beijing_code">110101</string>
+    <string name="shanghai_code">310101</string>
+    <string name="guangzhou_code">440103</string>
+    <string name="shenzhen_code">440304</string>
+
+    <!-- UI 文字 -->
+    <string name="search_hint">输入城市代码，如：110101</string>
+    <string name="search_button">查询</string>
+    <string name="update_time_prefix">更新时间: </string>
+    <string name="high_temp_prefix">最高：</string>
+    <string name="low_temp_prefix">最低：</string>
+    <string name="forecast_title">未来几天天气预报</string>
+    <string name="today">今天</string>
+    <string name="tomorrow">明天</string>
+    <string name="day_after_tomorrow">后天</string>
+    <string name="input_city_hint">请输入城市代码</string>
+    <string name="api_key_not_set">请先在 strings.xml 中配置高德 API Key</string>
+    <string name="network_error">网络错误</string>
+    <string name="request_failed">请求失败</string>
+</resources>
